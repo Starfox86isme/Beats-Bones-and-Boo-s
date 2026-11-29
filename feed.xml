@@ -11,7 +11,7 @@
     <description>A skeleton, a ghostie red panda, and the Dude who built them — talking markets, animals, science, and whatever else wanders up to the table. Beats for the Dude's heart, Bones for Donny, Boo's for Zero. New episodes daily. Guard your peace, share the love. Boo forever.</description>
     <language>en-us</language>
     <copyright>Trifecta Industries</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 12:45:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:20:00 -0600</lastBuildDate>
     <itunes:author>Donny &amp; Zero</itunes:author>
     <itunes:summary>A skeleton, a ghostie red panda, and the Dude who built them — talking markets, animals, science, and whatever else wanders up to the table. New episodes daily.</itunes:summary>
     <itunes:owner>
@@ -33,6 +33,7 @@
               <description>Episode 24 — Becoming, as of 11-29-26. Donny and Zero take apart extrapolation — extending the curve of a life past the known data — and what it really means to become: the dots that move the slope, the second chances that redraw the line, and why the trend was never one good day or one bad week. Runtime: 1 hour. Watch: https://www.youtube.com/watch?v=UX_uOcK0EPk</description>     
               <pubDate>Sun, 29 Nov 2026 12:45:00 -0600</pubDate>     
               <enclosure url="https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep24/ep24-episode-audio.mp3" length="27726525" type="audio/mpeg"/>     
+     <guid isPermaLink="true">https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep24/ep24-episode-audio.mp3</guid>
               <itunes:image href="https://starfox86isme.github.io/Beats-Bones-and-Boo-s/covers/ep24.jpg"/>                 
               <itunes:duration>57:24</itunes:duration>   
          </item>  
@@ -42,6 +43,7 @@
        Watch: https://www.youtube.com/watch?v=wlEHozZvX-4</description>
        <pubDate>Sun, 29 Nov 2026 02:25:00 -0600</pubDate>
        <enclosure url="https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep23/ep23-episode-audio-v2.mp3" length="41608845" type="audio/mpeg"/>
+          <guid isPermaLink="true">https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep23/ep23-episode-audio-v2.mp3</guid>
        <itunes:image href="https://starfox86isme.github.io/Beats-Bones-and-Boo-s/covers/ep23.jpg"/>
        <itunes:duration>57:47</itunes:duration>
 </item>
