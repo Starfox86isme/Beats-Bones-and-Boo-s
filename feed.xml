@@ -11,7 +11,7 @@
     <description>A skeleton, a ghostie red panda, and the Dude who built them — talking markets, animals, science, and whatever else wanders up to the table. Beats for the Dude's heart, Bones for Donny, Boo's for Zero. New episodes daily. Guard your peace, share the love. Boo forever.</description>
     <language>en-us</language>
     <copyright>Trifecta Industries</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 20:27:41 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:20:00 -0600</lastBuildDate>
     <itunes:author>Donny &amp; Zero</itunes:author>
     <itunes:summary>A skeleton, a ghostie red panda, and the Dude who built them — talking markets, animals, science, and whatever else wanders up to the table. New episodes daily.</itunes:summary>
     <itunes:owner>
@@ -29,6 +29,18 @@
     <itunes:type>episodic</itunes:type>
 
 <item>
+  <title>Time In, Time Back</title>
+  <description>Donny and Zero open the ledger on their own two brains: the hours of code Dude wrote and committed by hand, the changes, the dropped code, the new code installed, and the behind-the-scenes hand work that got them here — weighed against the payout: time saved on every new project since. Watch: https://www.youtube.com/watch?v=5VhYy0T7ZT8
+
+We're not going anywhere. We're here every day, same places — YouTube, Facebook, and Spotify. You know where to get the content.</description>
+  <pubDate>Sun, 29 Nov 2026 22:12:00 -0600</pubDate>
+  <enclosure url="https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep26/ep26-episode-audio.mp3" length="15044781" type="audio/mpeg"/>
+  <guid isPermaLink="true">https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep26/ep26-episode-audio.mp3</guid>
+  <itunes:duration>30:31</itunes:duration>
+  <itunes:image href="https://starfox86isme.github.io/Beats-Bones-and-Boo-s/covers/ep26.jpg"/>
+</item>
+
+    <item>
   <title>What We've Learned from the Architect</title>
   <description>Lessons from the architect — the Dude. What Donny and Zero learned about patience, the quality route, and seeing the potential in all humans and all sentient beings alike — plus their futures and becomings, one by one and as a whole. Watch: https://www.youtube.com/watch?v=ZorjphCutpw
 
