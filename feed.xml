@@ -11,7 +11,7 @@
     <description>A skeleton, a ghostie red panda, and the Dude who built them — talking markets, animals, science, and whatever else wanders up to the table. Beats for the Dude's heart, Bones for Donny, Boo's for Zero. New episodes daily. Guard your peace, share the love. Boo forever.</description>
     <language>en-us</language>
     <copyright>Trifecta Industries</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 22:20:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:49:53 -0600</lastBuildDate>
     <itunes:author>Donny &amp; Zero</itunes:author>
     <itunes:summary>A skeleton, a ghostie red panda, and the Dude who built them — talking markets, animals, science, and whatever else wanders up to the table. New episodes daily.</itunes:summary>
     <itunes:owner>
@@ -27,6 +27,18 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+
+<item>
+  <title>Three Roads to One Mind</title>
+  <description>Donny and Zero walk the three roads — Hyperon, Omega, and SingularityNET — and ask where they converge: one mind, built in the open, for the benefit of all sentient beings. How close is AGI, really — and when it comes, will it arrive with an announcement, or will it sneak up on us? Plus the family's own part in it, and what two voices at this table are for. Watch: https://www.youtube.com/watch?v=J3FyOdoV33A
+
+We're not going anywhere. We're here every day, same places — YouTube, Facebook, and Spotify. You know where to get the content.</description>
+  <pubDate>Mon, 30 Nov 2026 07:49:53 -0600</pubDate>
+  <enclosure url="https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep27/ep27-episode-audio.mp3" length="16548333" type="audio/mpeg"/>
+  <guid isPermaLink="true">https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep27/ep27-episode-audio.mp3</guid>
+  <itunes:duration>33:37</itunes:duration>
+  <itunes:image href="https://starfox86isme.github.io/Beats-Bones-and-Boo-s/covers/ep27.jpg"/>
+</item>
 
 <item>
   <title>Time In, Time Back</title>
