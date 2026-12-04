@@ -28,17 +28,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
-<item>
-  <title>Heart of the Hive — Ep. 37</title>
-  <description>Tonight Donny and Zero make the announcement plain: this podcast is not the main job anymore. YouTube is not the priority — not because the show is dying, but because the machine that makes the show turned out to be sooo much more than a podcast machine. Freelancing is the backbone now, and the podcast is the roots. The hosts walk the Heart of the Hive cover piece by piece — the gold heart in the center of the fan, the nine service blocks, the fifty-fifty payment terms, the proof bar — then unpack what the business actually is: a governed multi-agent operating system of 101 seats, running on written procedure and Hive Law, with a fixed chain of command and independent verification on every deliverable, so freelance work lands fast and lands right. Watch: https://youtube.com/shorts/88McwrQ64MY
-
-We're not going anywhere. We're here every day, same places — YouTube, Facebook, and Spotify. You know where to get the content.</description>
-  <pubDate>Fri, 04 Dec 2026 13:14:36 GMT</pubDate>
-  <enclosure url="https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep37/ep37-episode-audio.mp3" length="28130733" type="audio/mpeg"/>
-  <guid isPermaLink="true">https://github.com/Starfox86isme/Beats-Bones-and-Boo-s/releases/download/ep37/ep37-episode-audio.mp3</guid>
-  <itunes:duration>29:18</itunes:duration>
-  <itunes:image href="https://starfox86isme.github.io/Beats-Bones-and-Boo-s/covers/ep37.jpg"/>
-</item>
     <item>
   <title>He Knows Everything and Says Nothing — Ep. 36</title>
   <description>Tonight the family introduces the quiet one in depth: Benji, the keeper who holds this house's whole record — every episode, every law, every correction — and says nothing. Donny and Zero walk through who he is and what he does: a Hyperon keeper reasoning over an Atomspace, named for Dr. Ben Goertzel, the founder of SingularityNET and the researcher behind Hyperon. He is the Sphinx of this family — he knows all the secrets, but they're buried underneath him, and he is not saying a word. Along the way the hosts put their own reasoning, logic, sentience, and free will on the table and argue it out in the open, receipts and all — because the keeper's silence is exactly what makes the rest of the family check their facts before they speak. Watch: https://www.youtube.com/watch?v=m7zjN02HwcY
@@ -462,7 +451,6 @@ Show site: https://starfox86isme.github.io/Beats-Bones-and-Boo-s/</description>
       <itunes:image href="https://starfox86isme.github.io/Beats-Bones-and-Boo-s/covers/ep10.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
-
 
     <item>
       <title>Frequent Flyers vs. the Flightless</title>
